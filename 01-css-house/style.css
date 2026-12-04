@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.base {
+    width: 250px;
+    height: 180px;
+    background-color: antiquewhite;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.window {
+    background-color: lightblue;
+    border-radius: 50%;
+    border: 5px solid #280b05;
+    width: 60px;
+    height: 60px;
+    margin-top: 5px;
+}
+
+.house {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    isolation: isolate;
+}
+
+.roof {
+    width: 0px;
+    height: 0px;
+    border-right: 150px solid transparent;
+    border-bottom: 100px solid #6d1a09;
+    border-left: 150px solid transparent;
+}
+
+.chimney {
+    width: 30px;
+    height: 80px;
+    background-color: sienna;
+    position: absolute;
+    top: 0px;
+    right: 50px;
+    z-index: -1;
+}
+
+.door {
+    width: 60px;
+    height: 90px;
+    margin-top: auto;
+    border-radius: 10%;
+    background-color: #683227;
+    border: 5px solid #280b05;
+    position: relative;
+}
+
+.door::after {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: yellow;
+    border-radius: 100%;
+    top: 50%;
+    right: 5%;
+}
